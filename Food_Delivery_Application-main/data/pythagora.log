@@ -1,0 +1,26 @@
+2026-04-10T05:48:35.933Z INFO Is remote: false
+2026-04-10T05:48:35.940Z INFO Starting Local. Installation path: undefined
+2026-04-10T05:48:35.945Z INFO [MainProvider] Creating new MainProvider instance...
+2026-04-10T05:48:35.955Z INFO [TabsManager] Code view listener set up at initialization
+2026-04-10T05:48:35.961Z INFO Installation path exists: c:\Users\Bhavani S A\Desktop\Food_Delivery_Application-main\Food_Delivery_Application-main
+2026-04-10T05:48:35.968Z INFO Initializing database with URL: file:C:\Users\BHAVAN~1\AppData\Local\Temp\pythagora-temp\pythagora.db
+2026-04-10T05:48:35.987Z INFO Database file exists, skipping prisma generate/push for faster startup
+2026-04-10T05:48:35.990Z INFO Database initialized successfully
+2026-04-10T05:48:35.994Z INFO [Migration] Checking for database migration...
+2026-04-10T05:48:36.903Z INFO [Migration] No migration needed
+2026-04-10T05:48:53.131Z INFO [TabsManager] First file opened, triggering split view
+2026-04-10T05:48:53.134Z INFO [MainProvider] First file opened, creating split view
+2026-04-10T07:40:57.417Z INFO [TabsManager] First file opened, triggering split view
+2026-04-10T07:40:57.421Z INFO [MainProvider] First file opened, creating split view
+2026-04-10T07:46:35.032Z INFO [TabsManager] First file opened, triggering split view
+2026-04-10T07:46:35.036Z INFO [MainProvider] First file opened, creating split view
+2026-04-10T07:51:33.806Z INFO [TabsManager] First file opened, triggering split view
+2026-04-10T07:51:33.810Z INFO [MainProvider] First file opened, creating split view
+2026-04-10T07:51:38.207Z INFO [TabsManager] First file opened, triggering split view
+2026-04-10T07:51:38.209Z INFO [MainProvider] First file opened, creating split view
+2026-04-10T07:52:45.930Z INFO [TabsManager] First file opened, triggering split view
+2026-04-10T07:52:45.932Z INFO [MainProvider] First file opened, creating split view
+2026-04-10T07:53:19.804Z INFO [TabsManager] First file opened, triggering split view
+2026-04-10T07:53:19.807Z INFO [MainProvider] First file opened, creating split view
+2026-04-10T08:04:36.149Z INFO [TabsManager] First file opened, triggering split view
+2026-04-10T08:04:36.153Z INFO [MainProvider] First file opened, creating split view
